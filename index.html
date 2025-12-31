@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santa Finds Rudolf - 閱讀理解教學</title>
+    <style>
+        :root {
+            --primary-red: #d42426;
+            --primary-green: #165b33;
+            --snow-white: #f8f9fa;
+            --gold: #f8b229;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, "Microsoft JhengHei";
+            background-color: #e0f2f1;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* 標題區 */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1543589077-47d81606c1ad?auto=format&fit=crop&q=80&w=1000');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 10px solid var(--gold);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        header p {
+            font-size: 1.5rem;
+            background: rgba(212, 36, 38, 0.8);
+            display: inline-block;
+            padding: 5px 20px;
+            border-radius: 20px;
+        }
+
+        /* 容器 */
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        /* 課文區塊 */
+        .story-section {
+            margin-bottom: 40px;
+            padding: 20px;
+            border-left: 5px solid var(--primary-green);
+            background: #f9f9f9;
+        }
+
+        .highlight {
+            color: var(--primary-red);
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        .vocab-box {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .vocab-item {
+            background: var(--snow-white);
+            padding: 10px;
+            border: 1px dashed var(--primary-green);
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        /* 測驗區 */
+        .quiz-section {
+            background: var(--primary-green);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 50px;
+        }
+
+        .question {
+            margin-bottom: 20px;
+            background: rgba(255,255,255,0.1);
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .options button {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+
+        .options button:hover {
+            background: var(--gold);
+            color: black;
+        }
+
+        .feedback {
+            font-weight: bold;
+            margin-top: 10px;
+            display: none;
+        }
+
+        .success { color: #4eff4e; }
+        .wrong { color: #ffbcbc; }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🎅 Santa Finds Rudolf 🦌</h1>
+    <p>聖誕老人與魯道夫的奇遇記</p>
+</header>
+
+<div class="container">
+    
+    <div class="story-section">
+        <h2>📖 故事第一章：疲憊的聖誕老人</h2>
+        <p>It’s a <b>snowy</b> and <b>cold</b> night. Santa Claus is walking to the next village. He’s carrying a big bag of <b>presents</b>. [cite: 4]</p>
+        <p>Santa: "What a heavy bag! I’m <b>tired</b>. Let me take a <b>rest</b>." [cite: 4]</p>
+        <p><em>解說：在一個下雪寒冷的夜晚，聖誕老人背著沈重的禮物袋，覺得很累想休息。</em></p>
+        <div style="text-align:center;">
+                    </div>
+    </div>
+
+    <div class="story-section">
+        <h2>🌲 故事第二章：森林裡的紅鼻子</h2>
+        <p>Santa stops near a <b>forest</b>. He puts down his big bag. He sees something red behind a tree... is it an apple? [cite: 4]</p>
+        <p>Actually, it's <b>Rudolf</b>! He has a <b>special</b> red nose. [cite: 4]</p>
+        <p>Rudolf: "All my friends laugh at me. I’m very sad." [cite: 4]</p>
+        <div style="text-align:center;">
+                     </div>
+    </div>
+
+    <div class="story-section">
+        <h2>🛷 故事第三章：出發送禮物！</h2>
+        <p>Santa says: "I like your special nose. It’s like a light in the dark. Come with me!" [cite: 4]</p>
+        <p>Rudolf brings an old <b>sleigh</b>. Now, Rudolf always pulls Santa’s sleigh. [cite: 4]</p>
+        <div style="text-align:center;">
+                    </div>
+    </div>
+
+    <section>
+        <h2 style="color: var(--primary-red);">✨ 重要詞彙表 (Vocabulary)</h2>
+        <div class="vocab-box">
+            <div class="vocab-item"><b>Snowy</b><br>下雪的 [cite: 6]</div>
+            <div class="vocab-item"><b>Presents</b><br>禮物 [cite: 6]</div>
+            <div class="vocab-item"><b>Forest</b><br>森林 [cite: 6]</div>
+            <div class="vocab-item"><b>Different</b><br>不同的 [cite: 6]</div>
+            <div class="vocab-item"><b>Sleigh</b><br>雪橇 [cite: 6]</div>
+        </div>
+    </section>
+
+    <section class="quiz-section">
+        <h2>📝 小學堂隨堂測驗</h2>
+        <p>看看你對故事了解多少？</p>
+
+        <div class="question" id="q1">
+            <p>1. What is the weather like at the beginning?</p>
+            <div class="options">
+                <button onclick="checkAnswer('q1', 'wrong')">Sunny and hot</button>
+                <button onclick="checkAnswer('q1', 'correct')">Snowy and cold</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <div class="question" id="q2">
+            <p>2. What is Santa carrying?</p>
+            <div class="options">
+                <button onclick="checkAnswer('q2', 'correct')">A big bag of presents</button>
+                <button onclick="checkAnswer('q2', 'wrong')">A bag of apples</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <div class="question" id="q3">
+            <p>3. Where does Santa stop to rest?</p>
+            <div class="options">
+                <button onclick="checkAnswer('q3', 'wrong')">At a school</button>
+                <button onclick="checkAnswer('q3', 'correct')">Near a forest</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <div class="question" id="q4">
+            <p>4. Why was Rudolf sad?</p>
+            <div class="options">
+                <button onclick="checkAnswer('q4', 'wrong')">He was hungry</button>
+                <button onclick="checkAnswer('q4', 'correct')">Friends laughed at his nose</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <div class="question" id="q5">
+            <p>5. What does Rudolf do for Santa now?</p>
+            <div class="options">
+                <button onclick="checkAnswer('q5', 'correct')">Pulls his sleigh</button>
+                <button onclick="checkAnswer('q5', 'wrong')">Eats his apples</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2025 英文閱讀教學平台 - 讓學習變得更有趣！</p>
+</footer>
+
+<script>
+    function checkAnswer(questionId, result) {
+        const questionDiv = document.getElementById(questionId);
+        const feedback = questionDiv.querySelector('.feedback');
+        
+        feedback.style.display = 'block';
+        if (result === 'correct') {
+            feedback.innerHTML = "🌟 太棒了！答對了！";
+            feedback.className = "feedback success";
+        } else {
+            feedback.innerHTML = "❌ 再試一次喔！翻翻看課文。";
+            feedback.className = "feedback wrong";
+        }
+    }
+</script>
+
+</body>
+</html>
